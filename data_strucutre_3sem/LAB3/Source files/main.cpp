@@ -1,6 +1,7 @@
 #include <iostream>
 #include <limits>
 #include "List.h"
+#include "Benchmark.h"
 
 //! \brief Безопасное считывание целого числа с клавиатуры.
 int ReadInt(const char* prompt)
@@ -183,6 +184,9 @@ int main()
                 break;
             case 8:
                 HandleLinearSearch(list);
+                break;
+            case 9:
+                RunFullBenchmark();
                 break;
             case 0:
                 isRunning = false;

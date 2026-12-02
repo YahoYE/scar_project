@@ -8,6 +8,8 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 include_directories("${CMAKE_CURRENT_SOURCE_DIR}/Header files")
 
 add_executable(${PROJECT_NAME}
+        "Source files/Benchmark.cpp"
+        "Header files/Benchmark.h"
         "Header files/List.h"
         "Header files/Node.h"
         "Source files/List.cpp"
